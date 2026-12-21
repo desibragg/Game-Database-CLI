@@ -1,5 +1,7 @@
 # Game Database CLI 🎮
 
+**Live site:** [desibragg.github.io/Game-Database-CLI](https://desibragg.github.io/Game-Database-CLI/)
+
 A C program that parses video game data from a CSV file and queries it using a linked list.
 
 ## Overview
